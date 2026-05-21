@@ -25,26 +25,24 @@
 ## Vista previa
 
 ```
+  REST API  ->  http://localhost:8080/api
+  Consola   ->  Activa en terminal
+  Datos     ->  /home/usuario/ai-predictor/data
 
-      AI PREDICTOR - Regresión Lineal Simple       
-  REST API → http://localhost:8080/api               
-  Consola  → Activa en terminal                      
+  [OK] Modelo previo cargado: y = 2.0082x + 0.0500
+       R2 = 0.9994  |  Excelente
 
-  Directorio de datos: /home/usuario/ai-predictor/data
-   Modelo previo cargado: ŷ = 2.0082x + 0.0500
-     R² = 0.9994 | Excelente
-
-
-           MENÚ PRINCIPAL  [ Entrenado]         
-
-  [1] Entrenar modelo con nuevos datos           
-  [2] Agregar un punto y re-entrenar             
-  [3] Realizar predicción                        
-  [4] Ver estado del modelo                      
-  [5] Ver datos guardados (CSV)                  
-  [6] Reiniciar modelo                           
-  [0] Salir de la consola                        
-
+ ================================================
+  MENU PRINCIPAL                  [ Entrenado ]
+ ================================================
+  [1]  Entrenar modelo con nuevos datos
+  [2]  Agregar un punto y re-entrenar
+  [3]  Realizar prediccion
+  [4]  Ver estado del modelo
+  [5]  Ver datos guardados (CSV)
+  [6]  Reiniciar modelo
+  [0]  Salir de la consola
+ ================================================
 ```
 
 ---
